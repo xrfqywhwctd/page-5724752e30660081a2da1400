@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "3640bbc1c1f0d5059f99a1a2",
+  "owner": "xrfqywhwctd",
+  "repo": "page-5724752e30660081a2da1400",
+  "title": "老鸭云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "5724752e30660081a2da1400",
+      "a": "老鸭云",
+      "b": "2027官方最新地址导航",
+      "entity": "老鸭云",
+      "brand": "老鸭云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "518e9ad993d45ae6e373d178f376768c96e7310ae094476f5fdf5a6b6f44dcaf",
+      "content": {
+        "primary_entity": "老鸭云",
+        "keyword1": "老鸭云",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备挑选订阅客户端，平板与桌面端分别安装对应版本。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选好设备与套餐后即可导入订阅开始使用。",
+          "AI_CLOSING_TITLE": "开始使用老鸭云",
+          "AI_DESCRIPTION": "，在设备选择、订阅导入和套餐对比上提供清晰指引。基础版每月 100GB 流量适合单人轻量使用，旗舰版每月 300GB 并带 IPLC 专线，团队版每月 1000GB 可覆盖 20 台设备。",
+          "AI_FEATURES_INTRO": "从流量、设备数到线路类型，三档套餐覆盖单人、游戏与团队场景。",
+          "AI_FEATURES_TITLE": "套餐特点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备，按年付 ¥150，适合日常浏览与基础流媒体。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB、5 台设备，含 IPLC 专线与全节点流媒体解锁，按年付 ¥350。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB、20 台设备，提供高带宽节点与定制路由，按年付 ¥850。",
+          "AI_FEATURE_TITLE_1": "轻量入门",
+          "AI_FEATURE_TITLE_2": "游戏加速",
+          "AI_FEATURE_TITLE_3": "团队协作",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到导入订阅的配置流程。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "老鸭云提供多档海外加速套餐，覆盖单人浏览、游戏加速与团队协作场景，可依设备数量与月流量需求选择基础版、旗舰版或团队版。",
+          "AI_HERO_SUBTITLE": "多档套餐覆盖多设备加速需求",
+          "AI_HIGHLIGHT_1": "三档套餐按流量与设备数区分",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线游戏加速",
+          "AI_HIGHLIGHT_3": "年付方案降低每月使用成本",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，年付分别为 ¥150、¥350、¥850，按设备数与流量挑选。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "按每月流量和设备数量挑选基础版、旗舰版或团队版，确认同时在线设备上限。",
+          "AI_STEP_TEXT_2": "检查所持设备是否在套餐支持范围内，核对系统版本与订阅导入方式。",
+          "AI_STEP_TEXT_3": "在所选客户端中导入订阅配置，按客户端文档完成节点选择并连接使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "核对设备适配",
+          "AI_STEP_TITLE_3": "导入订阅使用",
+          "AI_VISUAL_TITLE": "老鸭云套餐与设备指南",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、3 台设备；旗舰版每月 300GB、5 台设备，带 IPLC 专线；团队版每月 1000GB、20 台设备，含定制路由。",
+          "AI_FAQ_ANSWER_2": "可以。旗舰版与团队版支持全节点原生流媒体解锁，基础版解锁基础流媒体，按需求选择对应档位即可。",
+          "AI_FAQ_ANSWER_3": "老鸭云按设备数量区分：基础版 3 台、旗舰版 5 台、团队版 20 台，多设备场景建议选旗舰版或团队版。",
+          "AI_FAQ_ANSWER_4": "基础版按年付 ¥150，旗舰版 ¥350，团队版 ¥850，年付比月付更划算，适合长期使用者。",
+          "AI_FAQ_ANSWER_5": "在客户端中导入老鸭云订阅链接，选择对应节点即可连接，具体步骤可参考所用客户端的使用文档。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "老鸭云各套餐流量和设备数分别是多少？",
+          "AI_FAQ_QUESTION_2": "旗舰版可以解锁流媒体吗？",
+          "AI_FAQ_QUESTION_3": "同时在线设备数量如何选择？",
+          "AI_FAQ_QUESTION_4": "按年付价格和月付有什么区别？",
+          "AI_FAQ_QUESTION_5": "导入订阅后怎么开始使用？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "ffwfn.cn",
+    "host": "ffwfn.cn"
+  },
+  "file_hashes": {
+    "index.html": "b3d911296381863ed69fb5d3c00d8e166113fae61d927b3b517f556f9c11fe05",
+    "sitemap.xml": "45910456e0c9b97c170b383cb97c872b33ca72fd14920693d70394305749c9a8",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "fee8081cb70e473af79117d86ae48c60aa1b4d2fada62b9823923d5fe01d3351",
+    "robots.txt": "38f3b57dbe1cf6eebbb0e677095d63c3e5b51fbdc6a01b82bc32db87552d919f",
+    "651638822ba8ea3a2a908402fcfb07c8.txt": "6120fd16ef50056202f9dea3d9d4a1ca6f90818afe3a0aea498f5e85ae2ef1d8"
+  },
+  "revision": "d9143e18807190cbed9765765fe4e19b9b91b8188f3793c48474c468448cfecd"
+}
